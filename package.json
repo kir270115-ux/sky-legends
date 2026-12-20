@@ -1,0 +1,16 @@
+{
+  "name": "sky-legends",
+  "version": "0.2.0",
+  "description": "Sky Legends Multiplayer",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "dependencies": {
+    "ws": "^8.18.0",
+    "pg": "^8.13.0"
+  }
+}
